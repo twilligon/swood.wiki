@@ -8,6 +8,6 @@ One could use this for real music, but the main purpose is for meme remixes like
 
 To install, see the article for your system:
 
-- [Windows](../Installing-swood-on-Windows)
+- [Windows](Installing-swood-on-Windows)
 - ~~Mac OS~~ (coming soon!)
-- [Linux](../Installing-swood-on-Linux)
+- [Linux](Installing-swood-on-Linux)
