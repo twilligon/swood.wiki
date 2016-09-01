@@ -1,1 +1,5 @@
-Go download [Python](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe) and `pip install swood`
+## Installer
+The simplest way to do this is to use the [installer]().
+
+## Manual install
+Coming soon!
