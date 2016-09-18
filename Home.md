@@ -11,3 +11,7 @@ To install, see the article for your system:
 - [Windows](Installing-swood-on-Windows)
 - ~~Mac OS~~ (coming soon!)
 - [Linux](Installing-swood-on-Linux)
+
+## Using `swood`
+
+See [How to use `swood`](How-to-use-swood).
