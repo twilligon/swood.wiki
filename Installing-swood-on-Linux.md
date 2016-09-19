@@ -1,1 +1,0 @@
-Install Python 3.5 and then `pip install swood`.
