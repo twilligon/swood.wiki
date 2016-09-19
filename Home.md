@@ -6,11 +6,7 @@ One could use this for real music, but the main purpose is for meme remixes like
 
 ## Installing `swood`
 
-To install, see the article for your system:
-
-- [Windows](Installing-swood-on-Windows)
-- ~~Mac OS~~ (coming soon!)
-- [Linux](Installing-swood-on-Linux)
+See the [website](https://meme.institute/swood/#downloads).
 
 ## Using `swood`
 
